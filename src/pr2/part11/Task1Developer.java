@@ -8,7 +8,7 @@ public class Task1Developer {
     public static void main(String[] args) throws ParseException {
         SimpleDateFormat fmt = new SimpleDateFormat("dd.MM.yyyy HH:mm:ss");
         // Дата и время получения задания
-        Date received = fmt.parse("15.10.2026 12:30:00");
+        Date received = new Date(1793221200000L);
         // Дата и время сдачи - текущие
         Date submitted = new Date();
         System.out.println("Разработчик: Пожаров");
